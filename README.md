@@ -1,15 +1,19 @@
 # Shop sóc bay Úc miền Bắc
 
-Bản nguồn website giới thiệu sản phẩm (thiết kế dạng Claude Design canvas).
+Website giới thiệu sản phẩm: sóc bay Úc (5 dòng), lồng và phụ kiện, thức ăn và thuốc thiết yếu.
 
-## Cấu trúc
-- `Main.dc.html` – Trang chủ
-- `DongSoc.dc.html` – Các dòng sóc bay (normal, white face, mosaic, white tip, leucy)
-- `CamNang.dc.html` – Cẩm nang nuôi sóc bay Úc
-- `DanhMuc.dc.html` – Danh mục sản phẩm (sóc, lồng và phụ kiện, thức ăn, thuốc)
-- `canvas.json` – Sắp xếp các trang trên canvas
+## Trang web (HTML thuần, chạy trực tiếp)
+- `index.html` – Trang chủ
+- `dong-soc.html` – Các dòng sóc bay
+- `cam-nang.html` – Cẩm nang nuôi sóc bay Úc
+- `danh-muc.html` – Danh mục sản phẩm
+- `assets/` – Icon Facebook, Zalo, TikTok, Messenger
 
-## Lưu ý
-- Các file `.dc.html` chỉ chạy trong trình xem artifact của Claude.
-- Icon mạng xã hội dùng link nội bộ `/_blob/...` nên sẽ không hiển thị khi mở ngoài artifact.
-- Muốn chạy trên GitHub Pages cần chuyển sang HTML thuần và tải icon về làm file ảnh.
+Nút điện thoại dùng link `tel:0369400858` nên mở thẳng trình gọi điện trên điện thoại.
+
+## Bản nguồn thiết kế
+- `source/*.dc.html` và `source/canvas.json`: bản gốc trên Claude Design.
+- `node scripts/build.js` tạo lại các file HTML ở thư mục gốc từ `source/`.
+
+## Xuất bản trên GitHub Pages
+Settings → Pages → Source: *Deploy from a branch* → Branch: `main`, thư mục `/ (root)`.
