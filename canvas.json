@@ -1,0 +1,79 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Artboard-lwc6.dc.html": {
+      "h": 600,
+      "handmade": true,
+      "page": "page-jhuazc",
+      "title": "Artboard 1",
+      "w": 800,
+      "x": 0,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 2100,
+      "is_interactive": true,
+      "title": "Trang chủ",
+      "w": 1360,
+      "x": 0,
+      "y": 0
+    },
+    "DongSoc.dc.html": {
+      "expand": "fill",
+      "h": 2800,
+      "is_interactive": true,
+      "title": "Các dòng sóc bay",
+      "w": 1360,
+      "x": 1480,
+      "y": 0
+    },
+    "CamNang.dc.html": {
+      "expand": "fill",
+      "h": 3800,
+      "is_interactive": true,
+      "title": "Cẩm nang nuôi sóc bay Úc",
+      "w": 1360,
+      "x": 2960,
+      "y": 0
+    },
+    "DanhMuc.dc.html": {
+      "expand": "fill",
+      "h": 3200,
+      "is_interactive": true,
+      "title": "Danh mục sản phẩm",
+      "w": 1360,
+      "x": 4440,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-14T08:20:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Main.dc.html",
+    "view": "focused"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "DongSoc.dc.html",
+    "CamNang.dc.html",
+    "DanhMuc.dc.html",
+    "Artboard-lwc6.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page 1"
+    },
+    {
+      "id": "page-jhuazc",
+      "name": "Page 2"
+    }
+  ],
+  "title": "Sóc Bay Úc"
+}

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Danh mục sản phẩm</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;display=swap">
+<style>
+body{margin:0;background:#EEF2EE;color:#14302A;font-family:'Be Vietnam Pro',system-ui,sans-serif}
+a{color:#14302A}a:hover{color:#4B635C}
+</style>
+</helmet>
+<div style="width:100%;background:#EEF2EE;color:#14302A;font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:17px;line-height:1.6">
+
+<!-- Header -->
+<div style="max-width:1200px;margin:0 auto;padding:20px clamp(16px,4vw,40px);box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px">
+<a href="Main.dc.html" style="font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:24px;letter-spacing:-0.01em;text-decoration:none">Shop sóc bay Úc miền Bắc</a>
+<nav style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px;font-weight:500">
+<a href="Main.dc.html" style="text-decoration:none;padding:8px 0">Trang chủ</a>
+<a href="DongSoc.dc.html" style="text-decoration:none;padding:8px 0">Các dòng sóc</a>
+<a href="CamNang.dc.html" style="text-decoration:none;padding:8px 0">Cẩm nang</a>
+<a href="DanhMuc.dc.html" aria-current="page" style="text-decoration:none;padding:8px 0;font-weight:600;border-bottom:2px solid #E8B923">Danh mục sản phẩm</a>
+<a href="#lienhe" style="text-decoration:none;padding:8px 0">Liên hệ</a>
+</nav>
+</div>
+
+<!-- Tiêu đề trang -->
+<div style="max-width:1200px;margin:0 auto;padding:clamp(24px,5vw,64px) clamp(16px,4vw,40px) clamp(24px,4vw,48px);box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#4B635C">Sản phẩm</p>
+<h1 style="margin:0;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-0.02em;text-wrap:balance">Danh mục sản phẩm</h1>
+<p style="margin:0;max-width:640px;color:#4B635C;font-size:18px">Sóc bay Úc, lồng và phụ kiện, thức ăn và thuốc thiết yếu. Giá và tình trạng hàng nhắn shop để biết.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#dm-soc" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #14302A;font-weight:600;text-decoration:none">Sóc bay Úc</a>
+<a href="#dm-long" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #14302A;font-weight:600;text-decoration:none">Lồng và phụ kiện</a>
+<a href="#dm-thucan" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #14302A;font-weight:600;text-decoration:none">Thức ăn và thuốc</a>
+</div>
+</div>
+
+<!-- Sóc bay Úc -->
+<div id="dm-soc" style="max-width:1200px;margin:0 auto;padding:clamp(24px,4vw,48px) clamp(16px,4vw,40px) clamp(48px,7vw,96px);box-sizing:border-box;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px">
+<h2 style="margin:0;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;text-wrap:balance">Sóc bay Úc</h2>
+<a href="DongSoc.dc.html" style="font-weight:600">Xem đặc điểm từng dòng →</a>
+</div>
+<div style="display:flex;flex-direction:column;background:#ffffff;border:1px solid #D3DDD6;border-radius:20px;padding:clamp(8px,2vw,16px) clamp(20px,3vw,32px);box-sizing:border-box">
+<sc-for list="{{morphs}}" as="m" hint-placeholder-count="5">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding:16px 0;border-bottom:1px solid #D3DDD6">
+<div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:2px">
+<span style="font-weight:600;font-size:19px">{{m.vn}}</span>
+<span style="color:#4B635C;font-size:16px">{{m.en}} · {{m.note}}</span>
+</div>
+<span style="font-weight:600;white-space:nowrap">Giá: [GIÁ]</span>
+</div>
+</sc-for>
+</div>
+</div>
+
+<!-- Lồng và phụ kiện -->
+<div id="dm-long" style="background:#14302A;color:#EEF2EE">
+<div style="max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(16px,4vw,40px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px">
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:24px;align-self:flex-start">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#A9BDB4">Lồng và phụ kiện</p>
+<h2 style="margin:0;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;text-wrap:balance">Một chỗ ở đủ cao để leo và lượn</h2>
+<p style="margin:0;color:#A9BDB4">Sóc bay hoạt động về đêm, leo trèo nhiều và chạy bánh xe hàng giờ. Lồng và đồ trang bị cần đúng kích thước và đủ chắc.</p>
+</div>
+<div style="background:#1D3F37;border-radius:16px;padding:20px 24px;display:flex;flex-direction:column;gap:10px">
+<p style="margin:0;font-weight:600">Chọn lồng theo ba điều</p>
+<p style="margin:0;color:#A9BDB4;font-size:16px">Song cách nhau tối đa 1,2 cm. Lồng cao hơn chiều rộng. Đặt nơi yên tĩnh, tránh gió lùa và nắng gắt.</p>
+</div>
+</div>
+<div style="flex:2 1 480px;min-width:0;display:flex;flex-direction:column">
+<sc-for list="{{cageItems}}" as="c" hint-placeholder-count="6">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:20px 0;border-bottom:1px solid #2C4A42">
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:4px">
+<span style="font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:22px;line-height:1.25">{{c.name}}</span>
+<span style="color:#A9BDB4;font-size:16px">{{c.spec}}</span>
+</div>
+<span style="font-weight:600;white-space:nowrap">Giá: [1000]</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<!-- Thức ăn và thuốc -->
+<div id="dm-thucan" style="max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(16px,4vw,40px) clamp(48px,7vw,96px);box-sizing:border-box;display:flex;flex-direction:column;gap:40px">
+<div style="max-width:680px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#4B635C">Thức ăn và thuốc thiết yếu</p>
+<h2 style="margin:0;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;text-wrap:balance">Khẩu phần cân bằng, tủ thuốc gọn</h2>
+<p style="margin:0;color:#4B635C">Sóc bay cần đạm, chất xơ và Ca:P theo tỉ lệ hợp lý. Mất cân bằng dinh dưỡng là vấn đề mà mọi người mới nuôi sóc bay úc thường xuyên gặp phải, và thức ăn được shop cung cấp đầy đủ dinh dưỡng phù hợp cho riêng sóc bay Úc.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 420px;min-width:0;background:#ffffff;border:1px solid #D3DDD6;border-radius:20px;padding:clamp(20px,3vw,32px);box-sizing:border-box;display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0 0 8px;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:1.2">Thức ăn</h3>
+<sc-for list="{{foodItems}}" as="f" hint-placeholder-count="4">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding:14px 0;border-top:1px solid #D3DDD6">
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px">
+<span style="font-weight:600">{{f.name}}</span>
+<span style="color:#4B635C;font-size:16px">{{f.spec}}</span>
+</div>
+<span style="font-weight:600;white-space:nowrap">Giá: [GIÁ]</span>
+</div>
+</sc-for>
+</div>
+<div style="flex:1 1 420px;min-width:0;background:#ffffff;border:1px solid #D3DDD6;border-radius:20px;padding:clamp(20px,3vw,32px);box-sizing:border-box;display:flex;flex-direction:column;gap:8px">
+<h3 style="margin:0 0 8px;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;line-height:1.2">Thuốc thiết yếu và bổ trợ</h3>
+<sc-for list="{{medItems}}" as="d" hint-placeholder-count="5">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding:14px 0;border-top:1px solid #D3DDD6">
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px">
+<span style="font-weight:600">{{d.name}}</span>
+<span style="color:#4B635C;font-size:16px">{{d.spec}}</span>
+</div>
+<span style="font-weight:600;white-space:nowrap">Giá: [GIÁ]</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="background:#F7ECC4;border-radius:16px;padding:20px 24px;display:flex;flex-direction:column;gap:4px">
+<p style="margin:0;font-weight:600">Khi sóc bỏ ăn, liệt chân sau hoặc tiêu chảy kéo dài</p>
+<p style="margin:0;font-size:16px">Đưa sóc đến bác sĩ thú y có kinh nghiệm với thú nhỏ. Thuốc điều trị bệnh cần có chỉ định của bác sĩ, danh sách trên chỉ gồm nhóm bổ trợ và sơ cứu. <a href="CamNang.dc.html#khamthuy" style="font-weight:600">Xem cẩm nang →</a></p>
+</div>
+</div>
+
+<!-- Liên hệ -->
+<div id="lienhe" style="background:#14302A;color:#EEF2EE">
+<div style="max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(16px,4vw,40px) 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;text-wrap:balance">Hỏi mua, hỏi cách nuôi</h2>
+<p style="margin:0;color:#A9BDB4;max-width:440px">Nhắn cho chúng tôi dòng sóc bạn quan tâm, số lượng và nơi nhận. Chúng tôi trả lời giá và tình trạng hàng.</p>
+</div>
+<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column">
+<p style="margin:0 0 16px;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#A9BDB4">Liên hệ trực tiếp</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px;padding-bottom:8px">
+<button type="button" onClick="{{togglePhone}}" aria-label="Hiện số điện thoại" style="width:56px;height:56px;padding:0;border:0;border-radius:50%;background:#EEF2EE;color:#14302A;display:inline-flex;align-items:center;justify-content:center;cursor:pointer">
+<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg>
+</button>
+<a href="https://zalo.me/0369400858" aria-label="Nhắn Zalo" style="display:inline-flex">
+<img src="/_blob/0428be5349c6e777f4c40f243e040a71" alt="Zalo" style="width:56px;height:56px;display:block;filter:invert(1)">
+</a>
+<a href="https://m.me/61576825453737" aria-label="Nhắn Messenger" style="display:inline-flex">
+<img src="/_blob/81981e6daf82aea4beefbb7f972caf4f" alt="Messenger" style="width:56px;height:56px;display:block">
+</a>
+</div>
+<sc-if value="{{showPhone}}" hint-placeholder-val="{{false}}">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:12px 0 4px">
+<span style="font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;font-weight:700;font-size:28px;letter-spacing:0.02em;user-select:text">0369 400 858</span>
+<button type="button" onClick="{{copyPhone}}" style="min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #EEF2EE;background:transparent;color:#EEF2EE;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer">{{copyLabel}}</button>
+<a href="tel:0369400858" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#E8B923;color:#14302A;font-weight:600;text-decoration:none">Gọi ngay</a>
+</div>
+</sc-if>
+<p style="margin:32px 0 4px;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#A9BDB4">Mạng xã hội</p>
+<div style="display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #2C4A42">
+<a href="https://www.facebook.com/profile.php?id=61576825453737" aria-label="Facebook" style="flex:0 0 44px;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center">
+<img src="/_blob/515112a5e94248c076bb281050b697c8" alt="Facebook" style="width:44px;height:44px;display:block;filter:invert(1)">
+</a>
+<a href="https://www.facebook.com/profile.php?id=61576825453737" style="flex:1 1 0;min-width:0;font-weight:600;color:#EEF2EE;text-decoration:underline">Fanpage Shop sóc bay Úc miền Bắc</a>
+</div>
+<div style="display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #2C4A42">
+<a href="https://www.tiktok.com/@yeu_soc_bay_uc" style="flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#1D3F37;color:#E8B923;display:inline-flex;align-items:center;justify-content:center">
+<img src="/_blob/b4440d78c742907b2d41ffad83cda347" alt="TikTok" style="width:24px;height:24px;display:block">
+</a>
+<a href="https://www.tiktok.com/@yeu_soc_bay_uc" style="flex:1 1 0;min-width:0;font-weight:600;color:#EEF2EE;text-decoration:underline">@yeu_soc_bay_uc</a>
+</div>
+<p style="margin:32px 0 4px;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#A9BDB4">Vị trí</p>
+<div style="display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #2C4A42">
+<a href="https://maps.app.goo.gl/AxxLoK5vM3Tzp2qj7" style="flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#1D3F37;color:#E8B923;display:inline-flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Cơ sở 1"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+</a>
+<a href="https://maps.app.goo.gl/AxxLoK5vM3Tzp2qj7" style="flex:1 1 0;min-width:0;font-weight:600;color:#EEF2EE;text-decoration:underline">Phủ Lý, Hà Nam · Xem bản đồ</a>
+</div>
+<div style="display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #2C4A42;border-bottom:1px solid #2C4A42">
+<a href="https://maps.app.goo.gl/WMbGA6SGYzaHiUaw8" style="flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#1D3F37;color:#E8B923;display:inline-flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Cơ sở 2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+</a>
+<a href="https://maps.app.goo.gl/WMbGA6SGYzaHiUaw8" style="flex:1 1 0;min-width:0;font-weight:600;color:#EEF2EE;text-decoration:underline">Xuân Mai, Chương Mỹ, Hà Nội · Xem bản đồ</a>
+</div>
+</div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:16px clamp(16px,4vw,40px) 32px;box-sizing:border-box">
+<p style="margin:0;font-size:14px;color:#A9BDB4">© Shop sóc bay Úc miền Bắc · Sóc bay Úc, lồng và phụ kiện, thức ăn và thuốc thiết yếu</p>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":3200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const morphs = [
+      { vn: 'Xám chuẩn', en: 'Normal', note: 'lông xám, sọc đen' },
+      { vn: 'Mặt trắng', en: 'White face', note: 'mặt sáng, sọc mảnh' },
+      { vn: 'Lông đốm', en: 'Mosaic', note: 'mảng trắng loang' },
+      { vn: 'Đuôi khoang trắng', en: 'White tip', note: 'chóp đuôi trắng' },
+      { vn: 'Thuần trắng', en: 'Leucistic', note: 'trắng toàn thân, mắt đen' }
+    ];
+
+    const cageItems = [
+      { name: 'Lồng sóc bay', spec: 'Khung cao, song cách nhau tối đa 1,2 cm, cửa rộng để vệ sinh.' },
+      { name: 'Bánh xe chạy', spec: 'Mặt xe liền, không thanh ngang, quay êm cho giờ chạy ban đêm.' },
+      { name: 'Nhà ngủ và túi ngủ vải', spec: 'Vải mềm, không sổ chỉ, treo cao trong lồng.' },
+      { name: 'Võng, cành và dây leo', spec: 'Cho sóc leo trèo và bám, đổi vị trí để đỡ chán.' },
+      { name: 'Bình nước và bát ăn', spec: 'Bình nước gắn lồng, bát nhỏ cố định để không bị lật.' },
+      { name: 'Túi bonding', spec: 'Túi đeo để sóc quen mùi và tiếng của bạn trong những tuần đầu.' }
+    ];
+
+    const foodItems = [
+      { name: 'Hỗn hợp dinh dưỡng cho sóc', spec: 'Khẩu phần nền, cân bằng đạm, trái cây và canxi.' },
+      { name: 'Trái cây và rau củ', spec: 'Táo, lê, dưa, khoai lang, bí. Rửa sạch, cắt nhỏ.' },
+      { name: 'Côn trùng', spec: 'Sâu superworm, dế, sâu canxi: nguồn đạm tươi hoặc sấy.' },
+      { name: 'Bột canxi', spec: 'Rắc lên trái cây theo liều ghi trên bao bì.' }
+    ];
+
+    const medItems = [
+      { name: 'Canxi và vitamin D3', spec: 'Bổ sung để phòng thiếu canxi, nhất là sóc non và sóc mang thai.' },
+      { name: 'Vitamin tổng hợp', spec: 'Dùng theo hướng dẫn, không tự tăng liều.' },
+      { name: 'Men vi sinh', spec: 'Ổn định tiêu hóa khi đổi thức ăn hoặc đổi môi trường.' },
+      { name: 'Điện giải', spec: 'Bù nước khi sóc mệt hoặc mất nước.' },
+      { name: 'Dung dịch sát trùng', spec: 'Sơ cứu vết xước nhỏ trước khi đưa đi khám.' }
+    ];
+
+    const showPhone = !!(this.state && this.state.showPhone);
+    const copied = !!(this.state && this.state.copied);
+    const togglePhone = () => this.setState({ showPhone: !showPhone });
+    const copyPhone = () => {
+      try {
+        navigator.clipboard.writeText('0369400858').then(() => this.setState({ copied: true }), () => {});
+      } catch (e) {}
+    };
+    const copyLabel = copied ? 'Đã sao chép' : 'Sao chép số';
+
+    return { morphs, cageItems, foodItems, medItems, showPhone, togglePhone, copyPhone, copyLabel };
+  }
+}
+</script>
+</body>
+</html>
